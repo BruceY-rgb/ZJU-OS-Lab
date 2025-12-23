@@ -1,0 +1,23 @@
+
+.vscode/
+!src/.vscode
+.DS_Store
+site/
+public/
+.idea/
+.gdbinit
+
+# Object files
+*.o
+
+# NTFS ghost files
+.ghost-ntfs-3g-*
+
+# 忽略编译产物
+*.o
+*.bin
+*.img
+*.zip
+vmlinux
+Image
+System.map
